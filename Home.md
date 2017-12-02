@@ -2,5 +2,34 @@ The idea to build standardized approach of sensor-box was emerged while building
 I needed to connect may devices to MQTT. I used Cayenne platform and mix of devices - Arduino, ESP8266, RPI.
 After I managed to connect ventilation system, power meters, temperature logging, air quality monitors i quickly discovered that it is not the way to go.  Each time I needed a breadboard, wires, modules and custom enclosure.
 So I decided to re-make the approach that I developed years ago. At that time I wanted to have everythinkg in one box with ability to connect several sensors with auto-detection, as well as various communication channels - WiFi, GPRS, Ethernet, 433MHz. Plus various power supplies including DC, PoE, 230V AC. Plus multiple user interfaces including LCD, 
-Here is how it looked like:
+
+The device became very costly and too complex for some simple tasks.
+So let's reinvent it.
+Features I'd like to have:
+* low cost
+* modular approach to be able to serve both simple and complex approaches
+* really tiny - want to pack it to constrained area like crowded fuse box in my house
+* ability to read many sensors like: humidity, temperature, power meter, air quality, distance, AC voltage, MODBUS
+* ability to control devices like: relays, PWM, voltage, MODBUS
+* automatic configuration - connection of a sensor or tranducer causes automatic update of mobile app and web interface.
+* compatibility with web service via MQTT protocol. 
+* usage of existing web and mobile app software.
+* Wifi, Ethernet and BT interfaces. I don't trust WiFi. For many critical applications Ethernet cable is a must.
+* Single CPU approach - lack of inter-cpu communication, single software to maintain
+* low power consumption. RPI-grade device power consumption is far too much. Single device is OK, but if you install them in tens of places it becomes an overkill cause the system that was meant to save power consumes more than is able to save.
+
+
+
+# Development history
+
+Here is a device described at the beginning of the Wiki.
+![Sensor_Station](/pics/sensor_Starion.PNG)
+
+
+However first version was meant to be portable and it was master thesis of my student - here is the project and the documentation  [documentaiton](https://www.ohwr.org/projects/hmt-3cha/wiki/wiki)
+Then I needed multichannel temperature logger with Ethernet access. So I used 16 low cost KTY18 sensors with AFE based on general purpose opamps + 10 bit ADC + embedded Linux single-board computer. The sensors required time-consuming calibration and I was not happy with such approach. The sensors were cheap but needed lots of work to use them.
+
+
+
+
 
