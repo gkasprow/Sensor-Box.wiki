@@ -24,10 +24,13 @@ Features I'd like to have:
 
 Here is a device described at the beginning of the Wiki.
 ![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/sensor_Starion.PNG)
-
+![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/20171202_151615.jpg)
 
 However first version was meant to be portable and it was master thesis of my student - here is the project and the documentation  [documentaiton](https://www.ohwr.org/projects/hmt-3cha/wiki/wiki)
+
 Then I needed multichannel temperature logger with Ethernet access. So I used 16 low cost KTY18 sensors with AFE based on general purpose opamps + 10 bit ADC + embedded Linux single-board computer. The sensors required time-consuming calibration and I was not happy with such approach. The sensors were cheap but needed lots of work to use them.
+Some render...
+![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/16ch_tempmeter.PNG)
 
 
 
