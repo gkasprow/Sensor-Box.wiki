@@ -23,7 +23,7 @@ Features I'd like to have:
 # Development history
 
 Here is a device described at the beginning of the Wiki.
-![Sensor_Station](/pics/sensor_Starion.PNG)
+![Sensor_Station](https://github.com/gkasprow/Sensor-Box/pics/sensor_Starion.PNG)
 
 
 However first version was meant to be portable and it was master thesis of my student - here is the project and the documentation  [documentaiton](https://www.ohwr.org/projects/hmt-3cha/wiki/wiki)
