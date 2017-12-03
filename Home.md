@@ -37,7 +37,7 @@ Some render...
 Yet another device was built as a Bachelor thesis of my student, Michal Krzeminski. It was portable temperature logger that cooperates with any type of resistive sensors. It supports up to 15 channels. Results are logged to the SD card. Initial application was temperature tests of enclosed PCB where miniature PT100 sensors were used.
 ![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/MK_logger.PNG)
 
-Sources of the devices described above are [here](https://github.com/gkasprow/Sensor-Box/tree/master/Sensor_Box_Hardware/OLD_designs)
+Altium sources of the devices described above are [here](https://github.com/gkasprow/Sensor-Box/tree/master/Sensor_Box_Hardware/OLD_designs)
 
 
 
