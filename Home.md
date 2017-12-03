@@ -1,4 +1,4 @@
-The idea to build standardized approach of sensor-box was emerged while building home automation system.
+The idea to build standardized approach of sensor-box hub emerged while building home automation system.
 I needed to connect may devices to MQTT. I used Cayenne platform and mix of devices - Arduino, ESP8266, RPI.
 After I managed to connect ventilation system, power meters, temperature logging, air quality monitors i quickly discovered that it is not the way to go.  Each time I needed a breadboard, wires, modules and custom enclosure.
 So I decided to re-make the approach that I developed years ago. At that time I wanted to have everythinkg in one box with ability to connect several sensors with auto-detection, as well as various communication channels - WiFi, GPRS, Ethernet, 433MHz. Plus various power supplies including DC, PoE, 230V AC. Plus multiple user interfaces including LCD, keyboard, extension connector.
@@ -28,11 +28,16 @@ Here is a device described at the beginning of the Wiki.
 ![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/sensor_Starion.PNG)
 ![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/20171202_151615.jpg)
 
-However first version was meant to be portable and it was master thesis of my student - here is the project and the documentation  [documentaiton](https://www.ohwr.org/projects/hmt-3cha/wiki/wiki)
+However first version was meant to be portable and it was master thesis of my student - here is the project and the   [documentaiton](https://www.ohwr.org/projects/hmt-3cha/wiki/wiki)
 
 Then I needed multichannel temperature logger with Ethernet access. So I used 16 low cost KTY18 sensors with AFE based on general purpose opamps + 10 bit ADC + embedded Linux single-board computer. The sensors required time-consuming calibration and I was not happy with such approach. The sensors were cheap but needed lots of work to use them.
 Some render...
 ![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/16ch_tempmeter.PNG)
+
+Yet another device was built as a Bachelor thesis of my student, Michal Krzeminski. It was portable temperature logger that cooperates with any type resistive sensors. It supports 15 channels. Results are logged to SD card. Initial application was temperature tests of enclosed PCB where miniature PT100 sensors were used.
+![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/MK_logger.PNG)
+
+Sources of the devices described above are [here](https://github.com/gkasprow/Sensor-Box/tree/master/Sensor_Box_Hardware/OLD_designs)
 
 
 
