@@ -16,10 +16,11 @@ Features I'd like to have:
 * usage of existing web and mobile app software.
 * Wifi, Ethernet and BT interfaces. I don't trust WiFi. For many critical applications Ethernet cable is a must.
 * Optional GPRS connectivity
-* Single CPU approach - lack of inter-cpu communication, single software to maintain
+* LoRa connectivity
+* single CPU approach - lack of inter-cpu communication, single software to maintain
 * low power consumption. RPI-grade device power consumption is far too much. Single device is OK, but if you install them in tens of places it becomes an overkill cause the system that was meant to save power consumes more than is able to save.
 * configuration via webpage or app
-* supply via POE, USB or battery
+* supply via POE,DC, USB or battery
 
 
 ###  Development history
