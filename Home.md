@@ -36,18 +36,18 @@ So far I designed:
 * [ESP32 base module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub)
 * [Ethernet PHY for ESP32 base module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub)
 * [Arduno M0 bompatible base module with Ethernet , 1-Wire and RS485](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub)
-* [PoE for Ethernet PHY](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options)
-* [Single channel power meter that can be extended to any number of channels](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules)
-* [GPRS connectivity](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication)
-* [AC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options)
-* [DC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options)
-* [Relay and analog IO module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules)
-* [Simple IO module with I2C, RS485 and 1-WIRE as extension for ESP32 module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules)
-* [Smart IO module with I2C, 1-Wire, analog inputs, analog outputs, digital inputs, digital outputs](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules)
-* [Smart CAN module supporting wall light switch](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules)
+* [PoE for Ethernet PHY](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#poe-supply)
+* [Single channel power meter that can be extended to any number of channels](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#energy-meter)
+* [GPRS connectivity](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication#gprs)
+* [AC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#ac-power-supply)
+* [DC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#dc-power-supply)
+* [Relay and analog IO module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-relay)
+* [Simple IO module with I2C, RS485 and 1-WIRE as extension for ESP32 module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#simple-io)
+* [Smart IO module with I2C, 1-Wire, analog inputs, analog outputs, digital inputs, digital outputs](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-io)
+* [Smart CAN module supporting wall light switch](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-can-io-module)
 
 Planned:
-- [LoRa base module](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication)
+- [LoRa base module](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication#lora)
 - LiFePo backup power module
 - LCD module
 - Humidity, temperature and pressure sensors module, at the moment they can be connected to general purpose IO modules.
