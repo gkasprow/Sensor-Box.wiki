@@ -6,11 +6,11 @@ So I decided to re-make the approach that I developed years ago. At that time I 
 The device became very costly and too complex for some simple tasks.
 So let's reinvent it.
 Features I'd like to have:
-* low cost, well below 20$
+* low cost, well below 20$ per module
 * modular approach to be able to serve both simple and complex approaches
 * really tiny - want to pack it to constrained area like crowded fuse box in my house
 * ability to read many sensors like: humidity, temperature, power meter, air quality, distance, AC voltage, MODBUS
-* ability to control devices like: relays, PWM, voltage, MODBUS
+* ability to control devices like: relays, PWM, voltage, MODBUS, CAN
 * automatic configuration - connection of a sensor or transducer causes automatic update of mobile app and web interface.
 * compatibility with web service via MQTT protocol. 
 * usage of existing web and mobile app software.
@@ -21,6 +21,32 @@ Features I'd like to have:
 * low power consumption. RPI-grade device power consumption is far too much. Single device is OK, but if you install them in tens of places it becomes an overkill cause the system that was meant to save power consumes more than is able to save.
 * configuration via webpage or app
 * supply via POE,DC, USB or battery
+
+###  Modular SensorBox
+Below is a drawing of the modular system I designed. It is still in development process but critical parts were verified using Arduino-style modules or breadboards or reused from other working designs.
+Several aspects and design choices were described in the issues.
+
+![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/SensorBox.PNG)
+
+So far I designed:
+* ESP32 base module
+* Ethernet PHY for ESP32 base module
+* PoE for Ethernet PHY
+* Single channel power meter that can be extended to any number of channels
+* GPRS connectivity
+* AC power input module
+* DC power input module
+* Arduno M0 bompatible base module with Ethernet , 1-Wire and RS485
+* Relay and analog IO module
+* Simple IO module with I2C, RS485 and 1-WIRE as extension for ESP32 module
+* Smart IO module with I2C, 1-Wire, analog inputs, analog outputs, digital inputs, digital outputs.
+
+Planned:
+- LoRa base module
+- LiFePo backup power module
+- LCD module
+- Humidity, temperature and pressure sensors module, at the moment they can be connected to general purpose IO modules.
+
 
 
 ###  Development history
