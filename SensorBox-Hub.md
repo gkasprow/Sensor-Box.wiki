@@ -9,7 +9,7 @@ In addition CAN is implemented. It will be used as a WiFi access channel to the 
 ![ESP32_Hub](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/ESP32.png)
 
 The Ethernet PHY module with PoE power path was designed. It is based on low power LAN8710A transceiver.
-![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/Ethernet.png)
+![Ethernet](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/Ethernet.png)
 
 
 
