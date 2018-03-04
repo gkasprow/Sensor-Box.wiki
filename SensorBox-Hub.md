@@ -13,5 +13,6 @@ It has W5500 Ethernet MAC+PHY attached, it can be extended by the PoE module plu
 The Hub module has CAN interface based on popular [CAN Chipset](https://github.com/gkasprow/Sensor-Box/issues/9) 
 Moreover it has 1-wire and MODBUS interfaces. 1-wire is meant to be used as a local temperature sensor while MODBUS supports devices mounted in same cubicle, like energy meters, relays and other home automation systems.
 USB interface is the update channel.
+**This module can serve as HAPCAN node.**
 
 ![ARM_Controller](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/ARM_Controller.png)
