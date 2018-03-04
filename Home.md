@@ -10,7 +10,7 @@ Features I'd like to have:
 * modular approach to be able to serve both simple and complex approaches
 * really tiny - want to pack it to constrained area like crowded fuse box in my house
 * ability to read many sensors like: humidity, temperature, power meter, air quality, distance, AC voltage, MODBUS
-* ability to control devices like: relays, PWM, voltage, MODBUS
+* ability to control devices like: relays, PWM, voltage, MODBUS, CAN
 * automatic configuration - connection of a sensor or transducer causes automatic update of mobile app and web interface.
 * compatibility with web service via MQTT protocol. 
 * usage of existing web and mobile app software.
@@ -39,10 +39,10 @@ So far I designed:
 * Arduno M0 bompatible base module with Ethernet , 1-Wire and RS485
 * Relay and analog IO module
 * Simple IO module with I2C, RS485 and 1-WIRE as extension for ESP32 module
+* Smart IO module with I2C, 1-Wire, analog inputs, analog outputs, digital inputs, digital outputs.
 
 Planned:
 - LoRa base module
-- GPRS module
 - LiFePo backup power module
 - LCD module
 - Humidity, temperature and pressure sensors module, at the moment they can be connected to general purpose IO modules.
