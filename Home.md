@@ -33,20 +33,21 @@ Example configuration is shown below:
 
 
 So far I designed:
-* ESP32 base module
-* Ethernet PHY for ESP32 base module
-* PoE for Ethernet PHY
-* Single channel power meter that can be extended to any number of channels
-* GPRS connectivity
-* AC power input module
-* DC power input module
-* Arduno M0 bompatible base module with Ethernet , 1-Wire and RS485
-* Relay and analog IO module
-* Simple IO module with I2C, RS485 and 1-WIRE as extension for ESP32 module
-* Smart IO module with I2C, 1-Wire, analog inputs, analog outputs, digital inputs, digital outputs.
+* [ESP32 base module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub)
+* [Ethernet PHY for ESP32 base module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub)
+* [Arduno M0 bompatible base module with Ethernet , 1-Wire and RS485](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub)
+* [PoE for Ethernet PHY](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options)
+* [Single channel power meter that can be extended to any number of channels](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules)
+* [GPRS connectivity](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication)
+* [AC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options)
+* [DC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options)
+* [Relay and analog IO module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules)
+* [Simple IO module with I2C, RS485 and 1-WIRE as extension for ESP32 module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules)
+* [Smart IO module with I2C, 1-Wire, analog inputs, analog outputs, digital inputs, digital outputs](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules)
+* [Smart CAN module supporting wall light switch](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules)
 
 Planned:
-- LoRa base module
+- [LoRa base module](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication)
 - LiFePo backup power module
 - LCD module
 - Humidity, temperature and pressure sensors module, at the moment they can be connected to general purpose IO modules.
