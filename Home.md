@@ -25,8 +25,12 @@ Features I'd like to have:
 ###  Modular SensorBox
 Below is a drawing of the modular system I designed. It is still in development process but critical parts were verified using Arduino-style modules or breadboards or reused from other working designs.
 Several aspects and design choices were described in the issues.
+Example configuration is shown below:
 
 ![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/SensorBox.PNG)
+
+![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/SensorBox-side.png)
+
 
 So far I designed:
 * ESP32 base module
