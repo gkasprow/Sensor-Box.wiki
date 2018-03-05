@@ -36,4 +36,15 @@ The relay module is very similar to the smart IO module. It has features:
 The energy meter module is based on low cost ATM90E26 IC. It has >1MOHm input resistance and fully differential input so it does not need galvanic isolation for voltage measurement. Current measurement is achieved using externally connected current transformer which can be installed directly on the current cable.
 ![Smart Relay](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/Energy_meter.png)
 
+## Smart CAN IO module
+This module was developed to support light or shutter switches. The design choices were described [here](https://github.com/gkasprow/Sensor-Box/issues/9)
+It features:
+
+*    SPDT bistable relay,
+*    SPDT (3 way) light switch
+*    detector of AC voltage on the lamp circuit
+*    DC-distributed 12V supply together with CAN bus
+*    Arduino HAPCAN library and client modified to support both relay and switch functionalities.
+
+![Smart Relay](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/CAN_Switch_Relay.png)
 
