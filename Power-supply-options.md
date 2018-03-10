@@ -14,5 +14,8 @@ This is simple module that accepts regulated 12V and down-converts it to 5V,3A u
 This module is based on popular, certified 10W MeanWell SMPS module. The SMPS module delivers 12V wich is then down-regulated using synchronous buck covnerter. Max current capability is 2A@5V. It is limited by max power of the SMPS module.
 ![DC Supply](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/AC_IN.png)
 
-
+## Battery backup
+Battery backup is essential in LoRa or GPRS applications where connectivity is maintained even without power supply. Example use case is alarm installation monitoring, meter readout. It could be essential also as a kind of UPS to enable smooth Linux system shutdown with logging of the power failure state.
+Since all logics is supplied by 5V rail, and anyway there is no reason to supply 12V rail, switch mode charger/power path was proposed. It is based on interesting chip from MPS : [MP2639A](http://www.monolithicpower.com/pub/media/document/MP2639A_r1.0.pdf). It provides charging of dual cell battery, buck converter, protection, fuel gauge, etc. I want to use two 18650 cells. They are popular, low cost, can be extracted from Laptop battery pack and won't disappear from the market like other popular form factors i.e. used in mobile phones. They also have significant capacity of over 3Ah. Two such cells can deliver 3*7.4 Wh of energy and supply the home automation system controller for several hours.
+ ![Backup](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/Bakup_PWR.png)
 
