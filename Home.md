@@ -43,12 +43,12 @@ Two example configurations are shown below:
 | [PoE for Ethernet PHY](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#poe-supply) | [verified in HW](https://github.com/gkasprow/Sensor-Box/wiki#modular-sensorbox), schematics done | no SW | PCB routing |
 | [Single channel power meter that can be extended to any number of channels](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#energy-meter) | [verified in HW](https://github.com/gkasprow/Sensor-Box/issues/2), schematics done | Cayenne running | PCB routing |
 | [GPRS connectivity](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication#gprs) | partially verified, schematics done | | PCB routing |
-| [AC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#ac-power-supply), schematics done | | no SW | PCB routing |
-| [DC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#dc-power-supply), schematics done | [verified in HW](https://github.com/gkasprow/Sensor-Box/issues/2) | no SW | PCB routing |
-| [Relay and analog IO module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-relay) | | schematics done | PCB routing |
+| [AC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#ac-power-supply) | schematics done| no SW | PCB routing |
+| [DC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#dc-power-supply) | [verified in HW](https://github.com/gkasprow/Sensor-Box/issues/2), schematics done | no SW | PCB routing |
+| [Relay and analog IO module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-relay) |  schematics done | | PCB routing |
 | [Simple IO module with I2C, RS485 and 1-WIRE as extension for ESP32 module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#simple-io) | schematics done | no SW | PCB routing |
 | [Smart IO module with I2C, 1-Wire, analog inputs, analog outputs, digital inputs, digital outputs](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-io) | schematics done| | PCB routing |
-| [Smart CAN module supporting wall light switch](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-can-io-module) | verified with Arduino ProMicro and CAN adaper board, schematics done | [hapcanuino running](https://github.com/Onixarts/Hapcanuino) | PCB routing |
+| [Smart CAN module supporting wall light switch](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-can-io-module) | verified with Arduino ProMicro and CAN adaper board, schematics done | [hapcanuino ](https://github.com/Onixarts/Hapcanuino) running | PCB routing |
 | [Linux Hub module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub#linux-hub) | Orange Pi module arrived, schematics done | | PCB routing |
 | Backup LiOn module | [verified in HW](https://github.com/gkasprow/Sensor-Box/wiki#modular-sensorbox) | no SW | schematics |
 | [LoRa base module](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication#lora) | modules and router arrived | | schematics |
