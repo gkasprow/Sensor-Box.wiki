@@ -48,3 +48,5 @@ It features:
 
 ![Smart Relay](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/CAN_Switch_Relay.png)
 
+## Air Quality Sensor CAN IO module
+This is module based on PMS7003 air quality sensor which analyses the particulates. In addition, Volatile Organic Compound (SGP30), temperature & humidity (HDC1000) sensors were added. The module is based on Smart CAN IO module where the relay was removed and sensors were added
