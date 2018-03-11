@@ -50,7 +50,7 @@ Two example configurations are shown below:
 | [Smart IO module with I2C, 1-Wire, analog inputs, analog outputs, digital inputs, digital outputs](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-io) | schematics done| | PCB routing |
 | [Smart CAN module supporting wall light switch](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-can-io-module) | verified with Arduino ProMicro and CAN adaper board, schematics done | [hapcanuino ](https://github.com/Onixarts/Hapcanuino) running | PCB routing |
 | [Linux Hub module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub#linux-hub) | Orange Pi module arrived, schematics done | | PCB routing |
-| Backup LiOn module | [verified in HW](https://github.com/gkasprow/Sensor-Box/wiki#modular-sensorbox) | no SW | schematics |
+| [Backup LiOn module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#battery-backup) | [verified in HW](https://github.com/gkasprow/Sensor-Box/wiki#modular-sensorbox) | no SW | schematics |
 | [LoRa base module](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication#lora) | modules and router arrived | | schematics |
 
 
