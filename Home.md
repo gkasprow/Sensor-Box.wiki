@@ -52,6 +52,7 @@ Two example configurations are shown below:
 | [Linux Hub module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub#linux-hub) | Orange Pi module arrived, schematics done | | PCB routing |
 | [Backup LiOn module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#battery-backup) | [verified in HW](https://github.com/gkasprow/Sensor-Box/wiki#modular-sensorbox) | no SW | schematics |
 | [LoRa base module](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication#lora) | modules and router arrived | | schematics |
+| [Air quality Sensor modue](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#air-quality-sensor-can-io-module) | PMS and VOC verified in HW | working with Cayenne | schematics |
 
 
 - LCD module
