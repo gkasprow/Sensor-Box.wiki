@@ -31,6 +31,9 @@ Two example configurations are shown below:
 
 ![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/SensorBox-side.png)
 
+The HW have just arrived 
+
+![](https://scontent-waw1-1.xx.fbcdn.net/v/t1.0-9/61461034_10219112045380877_2341158296200675328_n.jpg?_nc_cat=111&_nc_ht=scontent-waw1-1.xx&oh=625ce913311df37d1d430bdf97c04f18&oe=5D52FE5F)
 
 
 ###  Development status
