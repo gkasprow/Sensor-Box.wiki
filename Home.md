@@ -27,6 +27,10 @@ Features I'd like to have:\
 ###  Modular SensorBox
 Below is a drawing of the modular system I designed. It is still in development process but critical parts were verified using Arduino-style modules or breadboards or reused from other working designs. For some of them ESP Home yaml configuration is available.
 Several aspects and design choices were described in the issues.
+Example configuration with Ethernet POE; 8 channel 12bit ADC, 16 channel PWM, 2 energy meters and voltage tranducers
+
+![](https://private-user-images.githubusercontent.com/4325054/413609782-10f4e8f3-ed18-462f-b5fc-bcd635c84641.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mzk3MDQ5MzcsIm5iZiI6MTczOTcwNDYzNywicGF0aCI6Ii80MzI1MDU0LzQxMzYwOTc4Mi0xMGY0ZThmMy1lZDE4LTQ2MmYtYjVmYy1iY2Q2MzVjODQ2NDEuanBnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI1MDIxNiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNTAyMTZUMTExNzE3WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9NjdlMWNmMzBkNDZiNGMzNjI5ZmUwYWRmMzg2NmEyZWQxMjAwOGQ5ZjdhNzIyYmI3ZmU5NjQ1YzMzYmQ0N2M3NCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.thUvAvpZTeboIAx8uBoBhYnOGp5yyuu_bhnOVjPSsmQ)
+
 Two example configurations are shown below:
 
 ![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/SensorBox.PNG)
