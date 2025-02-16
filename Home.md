@@ -2,10 +2,12 @@ The idea to build standardized approach of sensor-box hub emerged while building
 I needed to connect many devices over MQTT to some control system. I used Cayenne platform and mix of devices - Arduino, ESP8266, RPI.
 After I managed to connect ventilation system, power meters, temperature logging, air quality monitors I quickly discovered that it is not the way to go.  Each time I needed a breadboard, wires, modules and custom enclosure.
 So I decided to re-make the approach that I developed years ago. At that time I wanted to have everything in one box with ability to connect several sensors, with auto-detection, as well as various communication channels - WiFi, GPRS, Ethernet, 433MHz. Plus various power supplies including DC, PoE, 230V AC. Plus multiple user interfaces including LCD, keyboard, extension connector.
+In the meantime I moved to ESP Home project and all new boards are compatible with it.
 
 The device became very costly and too complex for some simple tasks.
 So let's reinvent it.
-Features I'd like to have:
+Features I'd like to have:\
+* support from Home Assistant/ESP Home without writing c code, just Yaml configuration
 * low cost, well below 20$ per module
 * modular approach to be able to serve both simple and complex approaches
 * really tiny - want to pack it to constrained area like crowded fuse box in my house
@@ -23,7 +25,7 @@ Features I'd like to have:
 * supply via POE,DC, USB or battery
 
 ###  Modular SensorBox
-Below is a drawing of the modular system I designed. It is still in development process but critical parts were verified using Arduino-style modules or breadboards or reused from other working designs.
+Below is a drawing of the modular system I designed. It is still in development process but critical parts were verified using Arduino-style modules or breadboards or reused from other working designs. For some of them ESP Home yaml configuration is available.
 Several aspects and design choices were described in the issues.
 Two example configurations are shown below:
 
