@@ -46,23 +46,30 @@ The HW has just arrived
 
 | Board name    |  HW status         |  SW status       | Next activity |
 | ------------- |  --------------    | --------------   | --------------|
-| [ESP32 base module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub#esp32-hub) | assembled in various configurations and tested, schematics done | Cayenne running | PCB routing |
-| [Ethernet PHY for ESP32 base module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub) | verified on devkit, schematics done | [verified connectivity](https://github.com/gkasprow/Sensor-Box/issues/1) | PCB routing |
-| [Arduno M0 compatible base module with Ethernet , 1-Wire and RS485](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub#m0-arm-hub) | verified on Arduino M0 and RS485 module, schematics done | Cayenne running | PCB routing |
-| [PoE for Ethernet PHY](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#poe-supply) | [verified in HW](https://github.com/gkasprow/Sensor-Box/wiki#modular-sensorbox), schematics done | no SW | PCB routing |
-| [Single channel power meter that can be extended to any number of channels](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#energy-meter) | [verified in HW](https://github.com/gkasprow/Sensor-Box/issues/2), schematics done | Cayenne running | PCB routing |
-| [GPRS connectivity](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication#gprs) | partially verified, schematics done | | PCB routing |
-| [AC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#ac-power-supply) | schematics done| no SW | PCB routing |
-| [DC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#dc-power-supply) | [verified in HW](https://github.com/gkasprow/Sensor-Box/issues/2), schematics done | no SW | PCB routing |
-| [Relay and analog IO module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-relay) |  schematics done | | PCB routing |
-| [Simple IO module with I2C, RS485 and 1-WIRE as extension for ESP32 module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#simple-io) | schematics done | no SW | PCB routing |
-| [Smart IO module with I2C, 1-Wire, analog inputs, analog outputs, digital inputs, digital outputs](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-io) | schematics done| | PCB routing |
-| [Smart CAN module supporting wall light switch](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-can-io-module) | verified with Arduino ProMicro and CAN adaper board, schematics done | [hapcanuino ](https://github.com/Onixarts/Hapcanuino) running | PCB routing |
-| [Linux Hub module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub#linux-hub) | Orange Pi module arrived, schematics done | | PCB routing |
-| [Backup LiOn module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#battery-backup) | [verified in HW](https://github.com/gkasprow/Sensor-Box/wiki#modular-sensorbox) | no SW | schematics |
-| [LoRa base module](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication#lora) | modules and router arrived | | schematics |
-| [Air quality Sensor module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#air-quality-sensor-can-io-module) | PMS and VOC verified in HW, schematics done | working with Cayenne  | PCB routing |
-| RGB LED Driver module | Schematics done |  | PCB design |
+| [ESP32 base module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub#esp32-hub) | v1.1 | EH/HA running | -- |
+| [Ethernet PHY for ESP32 base module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub) | v1.1 | EH/HA running  | -- |
+| [Arduno M0 compatible base module with Ethernet , 1-Wire and RS485](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub#m0-arm-hub) | v1.0 | MQTT running | still needs tests |
+| [PoE for Ethernet PHY](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#poe-supply) | v1.0 | works, no SW needed | -- |
+| [Single channel power meter that can be extended to any number of channels](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#energy-meter) | [verified in HW](https://github.com/gkasprow/Sensor-Box/issues/2), | Cayenne running | replaced by 3 channel version |
+| [GPRS connectivity](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication#gprs) | v1.0 | -- | needs tests |
+| [AC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#ac-power-supply) | v1.0 |  works, no SW needed | -- |
+| [DC power input module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#dc-power-supply) | v1.0 |  works, no SW needed | -- |
+| [Relay and analog IO module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-relay) |  v1.0 | HA support |  |
+| [Simple IO module with I2C, RS485 and 1-WIRE as extension for ESP32 module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#simple-io) | v1.0 | -- |  |
+| [Smart IO module with I2C, 1-Wire, analog inputs, analog outputs, digital inputs, digital outputs](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-io) | v1.0 | -- |  |
+| [Smart CAN module supporting wall light switch](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#smart-can-io-module) | v1.0  | [hapcanuino ](https://github.com/Onixarts/Hapcanuino) running |  |
+| [Linux Hub module](https://github.com/gkasprow/Sensor-Box/wiki/SensorBox-Hub#linux-hub) | v1.0 | -- |  |
+| [Backup LiOn module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#battery-backup) | v1.0 | no SW | v1.1 needed |
+| [LoRa base module](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication#lora) | v1.0 | -- |  |
+| [Air quality Sensor module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#air-quality-sensor-can-io-module) | v1.0 | -- |  |
+| RGB LED Driver module | v1.0 | -- |     |
+| Sensor_Box_Power_Meter_3PH | v1.0, debugging | -- |  v1.1  |
+| Sensor_Box_PWM_DRV | v1.0  | works via lambda |  v1.1  |
+| Sensor_Box_Power_Meter_VT | v1.0, debugging | no SW needed |  |
+| Temp_Sensor_PWM_DRV | v1.0 | PID SW development | v1.1 |  |
+| Sensor_Box_ADC | v1.0 | works with EH/HA | v1.1 |
+| Sensor_Box_PWM_DRV_slow | PCB done | -- |  |
+
 
 - LCD module
 - Humidity, temperature and pressure sensors module, at the moment they can be connected to general purpose IO modules.
