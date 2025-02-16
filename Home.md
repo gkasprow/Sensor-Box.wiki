@@ -37,7 +37,7 @@ Two example configurations are shown below:
 
 ![Sensor_Station](https://raw.githubusercontent.com/wiki/gkasprow/Sensor-Box/pics/SensorBox-side.png)
 
-The HW has just arrived 
+
 
 ![](https://scontent-waw1-1.xx.fbcdn.net/v/t1.0-9/61461034_10219112045380877_2341158296200675328_n.jpg?_nc_cat=111&_nc_ht=scontent-waw1-1.xx&oh=625ce913311df37d1d430bdf97c04f18&oe=5D52FE5F)
 
@@ -62,13 +62,15 @@ The HW has just arrived
 | [Backup LiOn module](https://github.com/gkasprow/Sensor-Box/wiki/Power-supply-options#battery-backup) | v1.0 | no SW | v1.1 needed |
 | [LoRa base module](https://github.com/gkasprow/Sensor-Box/wiki/Wireless-communication#lora) | v1.0 | -- |  |
 | [Air quality Sensor module](https://github.com/gkasprow/Sensor-Box/wiki/Input---Output-and-Meter-modules#air-quality-sensor-can-io-module) | v1.0 | -- |  |
-| RGB LED Driver module | v1.0 | -- |     |
-| Sensor_Box_Power_Meter_3PH | v1.0, debugging | -- |  v1.1  |
-| Sensor_Box_PWM_DRV | v1.0  | works via lambda |  v1.1  |
+| Sensor_Box_BMS | [v1.0](https://github.com/gkasprow/Sensor-Box/issues/18) | works with EH/HA | v1.1   |
+| Sensor_Box_RGB_CTRL | v1.0, debugging | -- |  v1.1  |
+| Sensor_Box_Power_Meter_3PH | v1.0, debugging | RnD |  v1.1  |
+| Sensor_Box_PWM_DRV | [v1.0](https://github.com/gkasprow/Sensor-Box/issues/23)  | works via lambda |  v1.1  |
 | Sensor_Box_Power_Meter_VT | v1.0, debugging | no SW needed |  |
 | Temp_Sensor_PWM_DRV | v1.0 | PID SW development | v1.1 |  |
-| Sensor_Box_ADC | v1.0 | works with EH/HA | v1.1 |
-| Sensor_Box_PWM_DRV_slow | PCB done | -- |  |
+| Sensor_Box_ADC | [v1.0](https://github.com/gkasprow/Sensor-Box/issues/22) | works with EH/HA | v1.1 |
+| Sensor_Box_PWM_DRV_slow | PCB done | RnD |  |
+
 
 
 - LCD module
