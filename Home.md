@@ -61,6 +61,7 @@ Two example configurations are shown below:
 | Sensor_Box_BMS | [v1.0](https://github.com/gkasprow/Sensor-Box/issues/18) | works with EH/HA | v1.1   |
 | Sensor_Box_RGB_CTRL | v1.0, debugging | -- |  v1.1  |
 | Sensor_Box_Power_Meter_3PH | v1.0, debugging | RnD |  v1.1  |
+| Sensor_Box_RTD2DIG | v1.0 | -- |  v1.1  |
 | Sensor_Box_PWM_DRV | [v1.0](https://github.com/gkasprow/Sensor-Box/issues/23)  | works via lambda |  v1.1  |
 | Sensor_Box_Power_Meter_VT | v1.0, debugging | no SW needed |  |
 | Temp_Sensor_PWM_DRV | v1.0 | PID SW development | v1.1 |  |
