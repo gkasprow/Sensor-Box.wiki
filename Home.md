@@ -14,13 +14,9 @@ Features I'd like to have:\
 * really tiny - want to pack it to constrained area like crowded fuse box in my house
 * ability to read many sensors like: humidity, temperature, power meter, air quality, distance, AC voltage, MODBUS
 * ability to control devices like: relays, PWM, voltage, MODBUS, CAN
-* automatic configuration - connection of a sensor or transducer causes automatic update of mobile app and web interface.
-* compatibility with web service via MQTT protocol. 
-* usage of existing web and mobile app software.
-* Wifi, Ethernet and BT interfaces. I don't trust WiFi. For many critical applications Ethernet cable is a must.
+* Wifi and Ethernet interfaces. WiFi doesn't work reliablyin my place (too many networks). For many critical applications Ethernet cable is a must.
 * Optional GPRS connectivity
 * LoRa connectivity
-* single CPU approach - lack of inter-cpu communication, single software to maintain
 * low power consumption. RPI-grade device power consumption is far too much. Single device is OK, but if you install them in tens of places it becomes an overkill cause the system that was meant to save power consumes more than is able to save. Even tiny wifi devices consume at least 2W of power...
 * supply via POE,DC, USB or battery
 
