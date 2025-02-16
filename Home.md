@@ -7,9 +7,10 @@ In the meantime I moved to ESP Home project and all new boards are compatible wi
 The device became very costly and too complex for some simple tasks.
 So let's reinvent it.
 Features I'd like to have:\
-* support from Home Assistant/ESP Home without writing c code, just Yaml configuration
+* support for Home Assistant/ESP Home without writing c code, just Yaml configuration
 * low cost, well below 20$ per module
 * modular approach to be able to serve both simple and complex approaches
+* 2 categories of modules: addressed SPI where no SW is needed for module, only Yaml configuration; Modbus with Arduino software for MCU and direct HA access
 * really tiny - want to pack it to constrained area like crowded fuse box in my house
 * ability to read many sensors like: humidity, temperature, power meter, air quality, distance, AC voltage, MODBUS
 * ability to control devices like: relays, PWM, voltage, MODBUS, CAN
@@ -20,8 +21,7 @@ Features I'd like to have:\
 * Optional GPRS connectivity
 * LoRa connectivity
 * single CPU approach - lack of inter-cpu communication, single software to maintain
-* low power consumption. RPI-grade device power consumption is far too much. Single device is OK, but if you install them in tens of places it becomes an overkill cause the system that was meant to save power consumes more than is able to save.
-* configuration via webpage or app
+* low power consumption. RPI-grade device power consumption is far too much. Single device is OK, but if you install them in tens of places it becomes an overkill cause the system that was meant to save power consumes more than is able to save. Even tiny wifi devices consume at least 2W of power...
 * supply via POE,DC, USB or battery
 
 ###  Modular SensorBox
